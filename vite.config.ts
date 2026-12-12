@@ -24,6 +24,7 @@ const csp: Plugin = {
 
 export default defineConfig({
   plugins: [csp],
+  base: './',
   build: { target: 'es2022' },
   server: { port: 5101, strictPort: true, host: 'localhost' },
   preview: { port: 4101, strictPort: true, host: 'localhost' },
