@@ -161,7 +161,7 @@ export async function boot(root: HTMLElement): Promise<void> {
   const bar = h('header', 'appbar');
   const inner = h('div', 'appbar-in');
   const brand = h('a', 'brand'); brand.href = '#'; brand.addEventListener('click', (e) => { e.preventDefault(); showTab('today'); });
-  const logo = document.createElement('img'); logo.src = '/logo.svg'; logo.alt = ''; logo.width = 30; logo.height = 30;
+  const logo = document.createElement('img'); logo.src = './logo.svg'; logo.alt = ''; logo.width = 30; logo.height = 30;
   brand.append(logo, h('span', '', 'TypeForge'));
   const tabsEl = h('nav', 'tabs'); tabsEl.setAttribute('aria-label', 'Sections');
   const tabBtns = {} as Record<Tab, HTMLButtonElement>;
