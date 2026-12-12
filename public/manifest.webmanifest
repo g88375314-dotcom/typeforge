@@ -1,0 +1,13 @@
+{
+  "name": "TypeForge",
+  "short_name": "TypeForge",
+  "description": "A self-learning, adaptive typing trainer that works offline.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#27374D",
+  "theme_color": "#27374D",
+  "icons": [
+    { "src": "logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
